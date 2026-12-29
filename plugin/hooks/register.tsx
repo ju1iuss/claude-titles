@@ -27,7 +27,7 @@ export const register: Register = on => {
     const { exitCode } = await $.process.run(['open', '-g', `claude-titel://set?args=${encodeURIComponent(args)}`])
 
     if (exitCode !== 0) {
-      return { text: 'The app "Claude Titel" is missing. Start install.command from the claude-titel folder first.' }
+      return { text: 'The app "Claude Titles" is missing. Start install.command from the claude-titles folder first.' }
     }
 
     return { text: ['off', 'aus'].includes(args.toLowerCase()) ? 'Title removed.' : `Title set: ${args}` }

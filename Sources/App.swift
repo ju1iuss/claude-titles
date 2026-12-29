@@ -28,7 +28,7 @@ final class App: NSObject, NSApplicationDelegate, NSMenuDelegate {
 
   func applicationDidFinishLaunching(_ note: Notification) {
     let item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
-    item.button?.image = NSImage(systemSymbolName: "tag.fill", accessibilityDescription: "Claude Titel")
+    item.button?.image = NSImage(systemSymbolName: "tag.fill", accessibilityDescription: "Claude Titles")
     item.menu = NSMenu()
     item.menu?.delegate = self
     self.item = item

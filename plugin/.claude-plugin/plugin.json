@@ -1,10 +1,10 @@
 {
   "name": "titel",
   "version": "1.0.0",
-  "description": "/titel puts a big title on top of this Claude window (drawn by the Mac app Claude Titel)",
+  "description": "/titel puts a big title on top of this Claude window (drawn by the Mac app Claude Titles)",
   "author": {
     "name": "ju1iuss",
     "url": "https://github.com/ju1iuss"
   },
-  "homepage": "https://github.com/ju1iuss/claude-titel"
+  "homepage": "https://github.com/ju1iuss/claude-titles"
 }
