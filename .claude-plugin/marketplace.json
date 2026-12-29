@@ -1,0 +1,6 @@
+{
+  "name": "claude-titel",
+  "description": "Big titles on top of your Claude windows",
+  "owner": { "name": "ju1iuss" },
+  "plugins": [{ "name": "titel", "source": "./plugin", "description": "/titel puts a big title on this Claude window" }]
+}
